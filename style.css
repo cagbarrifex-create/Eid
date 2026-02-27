@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.container{
+    width: 400px;     /* width */
+    height: 350px;    /* height */
+
+    margin: 100px auto;
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+#reward{
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+h1{
+    color: green;
+}
+
+button{
+    padding: 10px 15px;
+    margin-top: 10px;
+    border: none;
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#message{
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
